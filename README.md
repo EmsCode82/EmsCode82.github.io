@@ -1,57 +1,33 @@
-# Eric Shepard — Jr Software Developer
+# Eric Shepard — Junior .NET Developer
 
-Static GitHub Pages portfolio. Cincinnati. C# / ASP.NET Core / SQL.
+Static GitHub Pages portfolio for Eric Shepard, a Cincinnati-based developer building data-driven web apps and APIs. Core stack: C#, ASP.NET Core, SQL Server, and EF Core.
 
-**Live site:** https://emscode82.github.io
+The site is plain HTML and CSS. There is no framework and no build step. Clone the repo and open `index.html`, or let GitHub Pages serve the repository root.
 
-Open to Jr Software Developer roles.
-
----
+**Site:** https://emscode82.github.io
 
 ## Pages
 
-- `index.html` — Home (who I am, Now building = Lab, three real projects)
-- `projects.html` — Assetgineer, Texture Resizer, LFG capstone API
-- `lab.html` — Lab (finished lessons only)
-- `lab/01-relational-tables.html` — Lesson 1: relational tables and primary keys
-- `lab/02-how-programs-think.html` — Lesson 2: how programs think
-- `about.html` — Bio, education, co-op, contact
-- `assetgineer.html` — Assetgineer case study
-- `style.css` — Shared theme (glass / dark)
+- `index.html` — Home: role, one-line intro, and links
+- `projects.html` — Projects, with an in-progress Facilities Work-Order Tracker and a commented project-card template
+- `about.html` — Short bio and education
+- `contact.html` — Email, GitHub, and LinkedIn
+- `case-study-template.html` — Copy this for a future project write-up. It is not linked in the nav and is disallowed in `robots.txt`
+- `404.html` — Not found, using the same theme
+- `style.css` — Shared dark glass theme
+- `sitemap.xml` — Home, Projects, About, and Contact
 
-No build step. Clone and open `index.html`, or let GitHub Pages serve the root.
+## Resume
 
----
+The Home page links to `/resume.pdf`.
 
-## Selected work
-
-- **Assetgineer** — live: https://assetgineer.com
-- **Texture Resizer** — GitHub only (not currently deployed): https://github.com/EmsCode82/texture-resizer
-- **LFG capstone API** — GitHub only: https://github.com/EmsCode82/LFGAppAPI
-
-## Lab
-
-Short lessons on junior-level software development fundamentals. Only finished lessons are listed.
-
-- **Lesson 1** — Relational tables and primary keys: https://emscode82.github.io/lab/01-relational-tables.html
-- **Lesson 2** — How programs think: https://emscode82.github.io/lab/02-how-programs-think.html
-
----
-
-## Education
-
-- A.A.S. Computer Programming & Database Management (CSD) — Cincinnati State (completed)
-- B.S. Software Application Development — University of Cincinnati (in progress)
-
----
+TODO: add `resume.pdf` at the site root when a current resume is ready. Do not commit a placeholder PDF.
 
 ## Contact
 
 - Email: emshepard721@gmail.com
-- LinkedIn: https://www.linkedin.com/in/eric-shepard-softwaredev
 - GitHub: https://github.com/EmsCode82
-
----
+- LinkedIn: https://www.linkedin.com/in/eric-shepard-jrdev
 
 ## License
 

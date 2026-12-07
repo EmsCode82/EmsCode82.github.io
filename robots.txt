@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /case-study-template.html
 
 Sitemap: https://emscode82.github.io/sitemap.xml
