@@ -3,33 +3,39 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About — Eric Shepard, Jr Software Developer</title>
-
-  <meta name="description" content="About Eric Shepard, Jr Software Developer in Cincinnati. C# / ASP.NET Core / SQL. A.A.S. completed at Cincinnati State; B.S. Software Application Development in progress at UC.">
-
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="About — Eric Shepard, Jr Software Developer">
-  <meta property="og:description" content="Cincinnati. C#, ASP.NET Core, and SQL. Army veteran. Open to Jr Software Developer roles.">
-  <meta property="og:url" content="https://emscode82.github.io/about.html">
-  <meta property="og:image" content="https://emscode82.github.io/img/screenshot2.png">
-  <meta name="twitter:card" content="summary_large_image">
-
-  <link rel="canonical" href="https://emscode82.github.io/about.html">
+  <title>About — Eric Shepard, Junior .NET Developer</title>
+  <meta name="description" content="About Eric Shepard, a Cincinnati-based Junior .NET Developer and U.S. military veteran. A.A.S. in Computer Programming and Database Management from Cincinnati State; B.S. in Software Application Development at the University of Cincinnati, resuming January 2027.">
+  <meta name="author" content="Eric Shepard">
   <meta name="theme-color" content="#0f1216">
+  <link rel="canonical" href="https://emscode82.github.io/about.html">
+
+  <meta property="og:site_name" content="Eric Shepard">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="About — Eric Shepard, Junior .NET Developer">
+  <meta property="og:description" content="Cincinnati-based Junior .NET Developer and U.S. military veteran. A.A.S. from Cincinnati State; B.S. at the University of Cincinnati, resuming January 2027.">
+  <meta property="og:url" content="https://emscode82.github.io/about.html">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="About — Eric Shepard, Junior .NET Developer">
+  <meta name="twitter:description" content="Cincinnati-based Junior .NET Developer and U.S. military veteran. A.A.S. from Cincinnati State; B.S. at the University of Cincinnati, resuming January 2027.">
 
   <link rel="stylesheet" href="style.css">
-  <link rel="icon" href="favicon.ico">
 </head>
+
 <body class="theme-glass bg-fancy">
   <a class="skip-link" href="#main">Skip to main content</a>
 
   <header class="site-header">
     <div class="brand">
       <h1>Eric Shepard</h1>
-      <p>Jr Software Developer</p>
+      <p>Junior .NET Developer</p>
       <ul class="meta">
-        <li class="chip">A.A.S. Computer Programming &amp; Database Management (CSD) — Cincinnati State</li>
-        <li class="chip">B.S. Software Application Development — University of Cincinnati (in progress)</li>
+        <li class="chip">Cincinnati</li>
+        <li class="chip">C#</li>
+        <li class="chip">ASP.NET Core</li>
+        <li class="chip">SQL Server</li>
+        <li class="chip">EF Core</li>
       </ul>
     </div>
 
@@ -37,106 +43,43 @@
       <nav class="nav" aria-label="Primary">
         <a href="index.html">Home</a>
         <a href="projects.html">Projects</a>
-        <a href="lab.html">Lab</a>
         <a href="about.html" class="active link-ux" aria-current="page">About</a>
+        <a href="contact.html">Contact</a>
       </nav>
-      <a class="btn cta" href="about.html#contact">Contact</a>
+      <a class="btn cta" href="contact.html">Contact</a>
     </div>
   </header>
 
   <main id="main">
     <div class="container">
-      <section class="panel" id="about">
-        <h2>About</h2>
+      <section class="panel" id="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About</h2>
         <p class="lead">
-          Jr Software Developer in Cincinnati. I work in <strong>C#</strong>,
-          <strong>ASP.NET Core</strong>, and <strong>SQL</strong> — web apps, REST APIs,
-          and relational databases. U.S. Army veteran.
+          I’m a Cincinnati-based developer building data-driven web apps and APIs.
         </p>
+        <p>I’m a U.S. military veteran.</p>
         <p>
-          I use Visual Studio, SQL Server Management Studio, and GitHub.
-          Selected work lives on the <a href="projects.html">Projects</a> page.
-          Finished CSD lessons live on the <a href="lab.html">Lab</a> page.
+          I’ve also experimented with AI-assisted product prototyping
+          (Assetgineer, a game-asset generator built on Base44; no longer hosted).
         </p>
       </section>
 
-      <section class="panel" id="education">
-        <h2>Education</h2>
+      <section class="panel" id="education" aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
         <dl>
-          <dt><strong>University of Cincinnati</strong> — B.S., Software Application Development (in progress)</dt>
-          <dd>Continuing from the A.A.S. into application development, data, and systems coursework.</dd>
+          <dt><strong>Cincinnati State</strong> — A.A.S., Computer Programming &amp; Database Management</dt>
+          <dd>Completed.</dd>
 
-          <dt><strong>Cincinnati State Technical &amp; Community College</strong> — A.A.S., Computer Programming &amp; Database Management (CSD) (completed)</dt>
-          <dd>
-            C#, ASP.NET Core, Java, Python, SQL Server/MySQL, web development, systems analysis, capstone, and co-op.
-            School work also included a Java/Spring Boot Purchase Request System (PRS) with MySQL.
-          </dd>
+          <dt><strong>University of Cincinnati</strong> — B.S., Software Application Development</dt>
+          <dd>In progress. Resuming January 2027.</dd>
         </dl>
-      </section>
-
-      <section class="panel" id="experience">
-        <h2>Work experience</h2>
-        <dl>
-          <dt><strong>PREDAQ Program Review System</strong> — Co-op (paid)</dt>
-          <dd>
-            ASP.NET Core, Identity, and EF Core: users, roles, and claims; a normalized schema with migrations;
-            and admin tooling, shipped in Agile sprints.
-          </dd>
-        </dl>
-      </section>
-
-      <section class="panel" id="skills">
-        <h2>Skills I actually use</h2>
-        <p class="tags">
-          <span class="tag">C#</span>
-          <span class="tag">ASP.NET Core</span>
-          <span class="tag">EF Core</span>
-          <span class="tag">SQL Server</span>
-          <span class="tag">MySQL</span>
-          <span class="tag">HTML</span>
-          <span class="tag">CSS</span>
-          <span class="tag">JavaScript</span>
-          <span class="tag">Python</span>
-          <span class="tag">Flask</span>
-          <span class="tag">Git / GitHub</span>
-        </p>
-      </section>
-
-      <section class="panel" id="contact">
-        <h2>Contact</h2>
-        <p>Email: <a href="mailto:emshepard721@gmail.com">emshepard721@gmail.com</a></p>
-        <p>
-          LinkedIn: <a href="https://www.linkedin.com/in/eric-shepard-softwaredev" target="_blank" rel="noopener">/eric-shepard-softwaredev</a>
-          · GitHub: <a href="https://github.com/EmsCode82" target="_blank" rel="noopener">@EmsCode82</a>
-        </p>
-        <p class="muted">Résumé available upon request. Open to Jr Software Developer roles.</p>
       </section>
     </div>
   </main>
 
   <footer>
-    <p>Open to Jr Software Developer roles — <a href="about.html#contact">Contact</a></p>
+    <p>Open to Junior .NET Developer roles — <a href="contact.html">Contact</a></p>
     <p>© 2026 Eric Shepard</p>
   </footer>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Eric Shepard",
-    "jobTitle": "Jr Software Developer",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Cincinnati",
-      "addressRegion": "OH"
-    },
-    "url": "https://emscode82.github.io",
-    "email": "emshepard721@gmail.com",
-    "sameAs": [
-      "https://www.linkedin.com/in/eric-shepard-softwaredev",
-      "https://github.com/EmsCode82"
-    ]
-  }
-  </script>
 </body>
 </html>

@@ -71,7 +71,8 @@ a:focus-visible {
 .btn.cta:hover,
 .btn.cta:focus-visible {
   border-color: var(--link);
-  background-color: rgba(90, 169, 230, 0.08);  /* subtle blue tint */
+  /* Keep the solid accent fill. An 8% tint left dark label text on the dark header. */
+  background-color: var(--accent);
 }
 
 .muted{ color:var(--muted); }
@@ -430,7 +431,7 @@ footer{
 
 .case-grid{
   display: grid;
-  grid-template-columns: 280px 1fr;
+  grid-template-columns: 1fr 280px; /* article, then a narrow aside */
   gap: 24px;
   align-items: start;
 }
@@ -599,4 +600,13 @@ footer{
 
 @media (max-width:700px){
   .lesson-table{ font-size:.9rem; }
+}
+
+/* Home: resume and profile buttons. Layout only; uses the existing button style. */
+.actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:var(--spacing-2);
+  align-items:center;
+  margin-top:var(--spacing-3);
 }

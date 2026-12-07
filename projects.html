@@ -3,33 +3,39 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projects — Eric Shepard, Jr Software Developer</title>
-
-  <meta name="description" content="Real projects from Eric Shepard, Jr Software Developer: Assetgineer (live), Texture Resizer (GitHub), and an LFG capstone API (GitHub).">
-
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Projects — Eric Shepard, Jr Software Developer">
-  <meta property="og:description" content="Assetgineer, Texture Resizer, and an ASP.NET Core LFG capstone API. Live or GitHub — no placeholders.">
-  <meta property="og:url" content="https://emscode82.github.io/projects.html">
-  <meta property="og:image" content="https://emscode82.github.io/img/screenshot1.png">
-  <meta name="twitter:card" content="summary_large_image">
-
-  <link rel="canonical" href="https://emscode82.github.io/projects.html">
+  <title>Projects — Eric Shepard, Junior .NET Developer</title>
+  <meta name="description" content="Projects by Eric Shepard, a Junior .NET Developer. A Facilities Work-Order Tracker built with ASP.NET Core 8, EF Core, and SQL Server is in progress.">
+  <meta name="author" content="Eric Shepard">
   <meta name="theme-color" content="#0f1216">
+  <link rel="canonical" href="https://emscode82.github.io/projects.html">
+
+  <meta property="og:site_name" content="Eric Shepard">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Projects — Eric Shepard, Junior .NET Developer">
+  <meta property="og:description" content="A Facilities Work-Order Tracker (ASP.NET Core 8, EF Core, SQL Server) is in progress. Case studies will be added when they are ready to show.">
+  <meta property="og:url" content="https://emscode82.github.io/projects.html">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Projects — Eric Shepard, Junior .NET Developer">
+  <meta name="twitter:description" content="A Facilities Work-Order Tracker (ASP.NET Core 8, EF Core, SQL Server) is in progress. Case studies will be added when they are ready to show.">
 
   <link rel="stylesheet" href="style.css">
-  <link rel="icon" href="favicon.ico">
 </head>
+
 <body class="theme-glass bg-fancy">
   <a class="skip-link" href="#main">Skip to main content</a>
 
   <header class="site-header">
     <div class="brand">
       <h1>Eric Shepard</h1>
-      <p>Jr Software Developer</p>
+      <p>Junior .NET Developer</p>
       <ul class="meta">
-        <li class="chip">A.A.S. Computer Programming &amp; Database Management (CSD) — Cincinnati State</li>
-        <li class="chip">B.S. Software Application Development — University of Cincinnati (in progress)</li>
+        <li class="chip">Cincinnati</li>
+        <li class="chip">C#</li>
+        <li class="chip">ASP.NET Core</li>
+        <li class="chip">SQL Server</li>
+        <li class="chip">EF Core</li>
       </ul>
     </div>
 
@@ -37,92 +43,69 @@
       <nav class="nav" aria-label="Primary">
         <a href="index.html">Home</a>
         <a href="projects.html" class="active link-ux" aria-current="page">Projects</a>
-        <a href="lab.html">Lab</a>
         <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
       </nav>
-      <a class="btn cta" href="about.html#contact">Contact</a>
+      <a class="btn cta" href="contact.html">Contact</a>
     </div>
   </header>
 
   <main id="main">
     <div class="container">
-      <section class="panel">
-        <h2>Projects</h2>
+      <section class="panel" id="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Projects</h2>
         <p class="lead">
-          Three finished pieces of work. If it isn’t done, it isn’t here.
+          The first project, a Facilities Work-Order Tracker (ASP.NET Core 8, EF Core, SQL Server), is in progress.
         </p>
 
-        <div class="grid">
-          <article class="card" id="assetgineer">
-            <h3><a href="assetgineer.html">Assetgineer</a></h3>
-            <span class="badge badge-live">Live</span>
-            <p>
-              AI-assisted web app for generating game art (characters, items, environments)
-              and managing the results with tags, collections, and version history.
-            </p>
-            <ul>
-              <li>Public UI is live and usable at assetgineer.com</li>
-              <li>Structured prompt controls, image-to-image, and a prompt analysis view</li>
-            </ul>
-            <div class="tags">
-              <span class="tag">Generative AI</span>
-            </div>
-            <p>
-              <a href="https://assetgineer.com" target="_blank" rel="noopener">Live site</a>
-              <span class="sep">·</span>
-              <a href="assetgineer.html">Case study</a>
-            </p>
-          </article>
+        <article class="card" id="facilities-work-order-tracker">
+          <h3>Facilities Work-Order Tracker</h3>
+          <p class="lesson-meta">In progress</p>
+          <p>
+            A case study will go here when the work is far enough along to walk through.
+          </p>
+          <div class="tags">
+            <span class="tag">ASP.NET Core 8</span>
+            <span class="tag">EF Core</span>
+            <span class="tag">SQL Server</span>
+          </div>
+        </article>
 
-          <article class="card" id="texture-resizer">
-            <h3>Texture Resizer</h3>
-            <span class="badge badge-github">GitHub</span>
-            <p>
-              Flask service that converts images into game-ready textures:
-              power-of-two resizing (512–4096), fit / crop / stretch, and alpha-preserving PNG/WebP.
-            </p>
-            <ul>
-              <li>Real Python/Flask code on GitHub</li>
-              <li>Not currently deployed — the old Railway URL 404s</li>
-            </ul>
-            <div class="tags">
-              <span class="tag">Flask</span>
-              <span class="tag">Python</span>
-              <span class="tag">Pillow</span>
-            </div>
-            <p>
-              <a href="https://github.com/EmsCode82/texture-resizer" target="_blank" rel="noopener">GitHub</a>
-            </p>
-          </article>
+        <!--
+          Project card template.
+          Copy this article into a <div class="grid"> when a project is ready to show.
+          Fields: problem, stack, live demo, repo, what I learned.
+          Add the live demo link only when that URL is actually deployed.
+          Duplicate case-study-template.html for the write-up, then link it from the title.
 
-          <article class="card" id="lfg">
-            <h3>LFG capstone API</h3>
-            <span class="badge badge-github">GitHub</span>
-            <p>
-              Cincinnati State capstone: an ASP.NET Core Web API for a Looking-for-Group app.
-              JWT auth, posts, chat, and reviews. API only — no live client.
-            </p>
-            <ul>
-              <li>ASP.NET Core 8, EF Core, SQL Server</li>
-              <li>REST controllers for users, posts, chats, reviews, and games</li>
-            </ul>
-            <div class="tags">
-              <span class="tag">ASP.NET Core</span>
-              <span class="tag">JWT</span>
-              <span class="tag">EF Core</span>
-              <span class="tag">SQL Server</span>
-            </div>
-            <p>
-              <a href="https://github.com/EmsCode82/LFGAppAPI" target="_blank" rel="noopener">GitHub</a>
-            </p>
-          </article>
-        </div>
+          <div class="grid">
+            <article class="card" id="project-slug">
+              <h3><a href="project-slug.html">Project name</a></h3>
+              <p class="lesson-meta">In progress</p>
+              <p><strong>Problem.</strong> Who it is for and what was missing.</p>
+              <p><strong>Stack.</strong> C#, ASP.NET Core, SQL Server, EF Core.</p>
+              <p><strong>What I learned.</strong> One honest sentence.</p>
+              <div class="tags">
+                <span class="tag">ASP.NET Core</span>
+                <span class="tag">EF Core</span>
+                <span class="tag">SQL Server</span>
+              </div>
+              <p>
+                <a href="https://example.com" target="_blank" rel="noopener noreferrer">Live demo</a>
+                <span class="sep">·</span>
+                <a href="https://github.com/EmsCode82/project-slug" target="_blank" rel="noopener noreferrer">Repo</a>
+                <span class="sep">·</span>
+                <a href="project-slug.html">Case study</a>
+              </p>
+            </article>
+          </div>
+        -->
       </section>
     </div>
   </main>
 
   <footer>
-    <p>Open to Jr Software Developer roles — <a href="about.html#contact">Contact</a></p>
+    <p>Open to Junior .NET Developer roles — <a href="contact.html">Contact</a></p>
     <p>© 2026 Eric Shepard</p>
   </footer>
 </body>

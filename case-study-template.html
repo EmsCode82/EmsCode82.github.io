@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case study template — Eric Shepard</title>
+  <meta name="description" content="Template for a future project case study on Eric Shepard’s portfolio. Not a published project.">
+  <meta name="author" content="Eric Shepard">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0f1216">
+
+  <meta property="og:site_name" content="Eric Shepard">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Case study template — Eric Shepard">
+  <meta property="og:description" content="Copy this page for a future project write-up. It is not a published case study.">
+  <meta property="og:url" content="https://emscode82.github.io/case-study-template.html">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Case study template — Eric Shepard">
+  <meta name="twitter:description" content="Copy this page for a future project write-up. It is not a published case study.">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<!--
+  Case study page template.
+  1. Duplicate this file as project-slug.html.
+  2. Replace every bracketed line, the title, and the meta description.
+  3. Remove the noindex tag, add the page to sitemap.xml, and link it from projects.html.
+  4. Uncomment the live demo anchor only when that URL is deployed.
+  5. Article markup comes before the aside so .case-grid can place a wide column, then a 280px sidebar.
+-->
+
+<body class="theme-glass bg-fancy">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="brand">
+      <h1>Eric Shepard</h1>
+      <p>Junior .NET Developer</p>
+      <ul class="meta">
+        <li class="chip">Cincinnati</li>
+        <li class="chip">C#</li>
+        <li class="chip">ASP.NET Core</li>
+        <li class="chip">SQL Server</li>
+        <li class="chip">EF Core</li>
+      </ul>
+    </div>
+
+    <div class="header-row">
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="projects.html" class="active link-ux" aria-current="page">Projects</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="btn cta" href="contact.html">Contact</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container case-grid">
+      <article class="panel" aria-labelledby="case-title">
+        <p class="lesson-kicker">Template · not linked in the nav</p>
+        <h2 id="case-title">[Project name]</h2>
+        <p class="lesson-meta">Replace every bracketed line before you link this page from Projects.</p>
+
+        <nav class="toc" aria-label="On this page">
+          <strong>Contents:</strong>
+          <a href="#problem">Problem</a> ·
+          <a href="#stack">Stack</a> ·
+          <a href="#learned">What I learned</a>
+        </nav>
+
+        <h3 id="problem">Problem</h3>
+        <p>[Who it is for, and what was missing.]</p>
+
+        <h3 id="stack">Stack</h3>
+        <div class="tags">
+          <span class="tag">ASP.NET Core</span>
+          <span class="tag">EF Core</span>
+          <span class="tag">SQL Server</span>
+        </div>
+
+        <h3 id="learned">What I learned</h3>
+        <p>[One honest sentence.]</p>
+
+        <!--
+          Live demo: uncomment only when the URL is deployed.
+          <p><a href="https://example.com" target="_blank" rel="noopener noreferrer">Live demo</a></p>
+          Repo: replace the href when the repository is public.
+          <p><a href="https://github.com/EmsCode82/project-slug" target="_blank" rel="noopener noreferrer">Repo</a></p>
+        -->
+        <p class="muted">Demo and repository links stay out of the page until those URLs exist.</p>
+        <p><a href="projects.html">Back to Projects</a></p>
+      </article>
+
+      <aside class="case-aside" aria-labelledby="facts-heading">
+        <div class="card">
+          <h2 id="facts-heading">Quick facts</h2>
+          <ul class="list-compact">
+            <li><strong>Status:</strong> [Not published]</li>
+            <li><strong>Stack:</strong> [C#, ASP.NET Core, SQL Server, EF Core]</li>
+            <li><strong>Repo:</strong> [Add when the repository is public]</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <p>Open to Junior .NET Developer roles — <a href="contact.html">Contact</a></p>
+    <p>© 2026 Eric Shepard</p>
+  </footer>
+</body>
+</html>
